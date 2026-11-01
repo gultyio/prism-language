@@ -26,10 +26,22 @@ pr-install WC+
 pr-install Bitwin
 pr-install IAF
 pr-install C-S
+pr-install C-S+
+pr-install PlatformerX
+pr-install Movements+
+pr-install ClickToSet
+pr-install Argon
 ```
 
 Packages are installed per user under `%APPDATA%\Prism\libraries`. Load an
 installed package in a `.prism` script with `library.use;[Name]`.
+
+The additional libraries include C-S+ for running selected functions/classes
+from the store chooser, PlatformerX for 2D platforms and player physics,
+Movements+ for custom multi-key platformer controls, and ClickToSet for
+triggering functions or shape actions when a window is clicked. Argon adds
+canvas buttons, rotation, transitions, physics click-spawning, and image import
+for 2D projects. See `Prism\README.md` for command syntax and examples.
 
 ### WC (Window Customization)
 
