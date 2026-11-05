@@ -1,0 +1,14 @@
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\bin\Debug\net8.0-windows\FilePort.exe
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\bin\Debug\net8.0-windows\FilePort.deps.json
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\bin\Debug\net8.0-windows\FilePort.runtimeconfig.json
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\bin\Debug\net8.0-windows\FilePort.dll
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\bin\Debug\net8.0-windows\FilePort.pdb
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.GeneratedMSBuildEditorConfig.editorconfig
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.AssemblyInfoInputs.cache
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.AssemblyInfo.cs
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.csproj.CoreCompileInputs.cache
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.dll
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\refint\FilePort.dll
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.pdb
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\FilePort.genruntimeconfig.cache
+D:\UserDesktopM6\Stuff\File Explorer\OneDrive\Desktop\PRISM\FilePort\obj\Debug\net8.0-windows\ref\FilePort.dll
